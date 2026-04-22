@@ -1,0 +1,21 @@
+{
+  "name": "getz-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GetZ is a text-first social media platform with a green-on-black cyber aesthetic.",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client",
+    "lint": "npm run lint --prefix client",
+    "start": "npm run start --prefix server"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "dependencies": {
+    "vite": "^8.0.9"
+  }
+}
